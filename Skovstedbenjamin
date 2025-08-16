@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BRAND_NAME — Official Website & SMS Terms</title>
+  <meta name="description" content="Official site for BRAND_NAME. Learn about our services, how to contact us, and our SMS texting program terms, privacy policy, and terms of service." />
+  <style>
+    :root {
+      --bg: #0f172a; /* slate-900 */
+      --card: #111827; /* gray-900 */
+      --muted: #94a3b8; /* slate-400 */
+      --fg: #f8fafc; /* slate-50 */
+      --accent: #22c55e; /* emerald-500 */
+      --soft: rgba(255,255,255,0.06);
+    }
+    html, body { margin:0; padding:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: var(--bg); color: var(--fg); }
+    a { color: var(--fg); text-decoration: none; border-bottom: 1px dashed var(--muted); }
+    a:hover { color: white; border-bottom-color: var(--fg); }
+    header { position: sticky; top:0; backdrop-filter: blur(8px); background: rgba(15,23,42,0.7); border-bottom: 1px solid var(--soft); z-index: 30; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+    .nav { display:flex; align-items:center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 700; letter-spacing: 0.2px; }
+    .nav a { margin-left: 1rem; font-size: 0.95rem; color: var(--muted); border: 0; }
+    .nav a:hover { color: #fff; }
+    .hero { padding: 72px 0 48px; border-bottom: 1px solid var(--soft); background: linear-gradient(180deg, rgba(34,197,94,0.06), rgba(0,0,0,0)); }
+    h1 { font-size: clamp(1.8rem, 1.2rem + 2.5vw, 3rem); margin: 0 0 0.25rem; }
+    p.lead { color: var(--muted); font-size: 1.05rem; max-width: 70ch; }
+    section { padding: 36px 0; border-bottom: 1px solid var(--soft); }
+    h2 { margin: 0 0 0.5rem; font-size: 1.4rem; }
+    .card { background: var(--card); border: 1px solid var(--soft); border-radius: 16px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+    ul { margin: 0.5rem 0 0.5rem 1.25rem; }
+    .grid { display:grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 800px){ .grid { grid-template-columns: 1fr 1fr; } }
+    footer { padding: 24px 0 48px; color: var(--muted); font-size: 0.9rem; }
+    .small { font-size: 0.95rem; color: var(--muted); }
+    .badge { display:inline-block; padding: 4px 10px; border-radius: 999px; background: var(--soft); color: var(--fg); font-size: 0.8rem; margin-bottom: 8px; }
+    code { background: rgba(148,163,184,0.15); padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">BRAND_NAME</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#sms-terms">SMS Terms</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#tos">Terms</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Official Website</span>
+      <h1>BRAND_NAME</h1>
+      <p class="lead">We are a real estate solutions company connecting sellers and investors. This is our official website where you can learn about our services and read our SMS program terms, privacy policy, and terms of service.</p>
+      <p class="small"><strong>Legal entity:</strong> LEGAL_ENTITY_NAME • <strong>EIN:</strong> 12-3456789 • <strong>Address:</strong> 123 Main St, Suite 100, City, ST 00000 • <strong>Email:</strong> hello@yourdomain.com • <strong>Phone:</strong> (555) 555-5555</p>
+    </section>
+
+    <section id="about">
+      <div class="grid">
+        <div class="card">
+          <h2>What we do</h2>
+          <p>We buy, sell, and assign residential properties. We may contact you about property opportunities, appointment reminders, and important updates.</p>
+          <p class="small">No purchase is required to receive SMS messages. Consent is not a condition of purchase.</p>
+        </div>
+        <div class="card">
+          <h2>Join our SMS list (opt-in)</h2>
+          <p>To opt in, either (1) text <code>START</code> to (XXX) XXX-XXXX, or (2) submit the form below and check the SMS consent box. Message frequency varies. Message & data rates may apply.</p>
+          <p><em>Embed your form here:</em></p>
+          <div class="card" style="background:#0b1220; border-style:dashed; text-align:center;">
+            <p class="small">Paste your Google Form embed code here (or any form tool). Example:</p>
+            <code>&lt;iframe src="https://docs.google.com/forms/d/e/EXAMPLE/viewform?embedded=true" width="100%" height="640" frameborder="0"&gt;&lt;/iframe&gt;</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sms-terms">
+      <div class="card">
+        <h2>SMS Terms & Conditions</h2>
+        <p><strong>Program name:</strong> BRAND_NAME Alerts</p>
+        <ul>
+          <li><strong>Opt-in:</strong> By texting <code>START</code> to (XXX) XXX-XXXX or submitting our web form with the SMS consent box checked, you agree to receive recurring SMS messages from BRAND_NAME at the mobile number provided.</li>
+          <li><strong>Purpose:</strong> Messages may include property alerts, appointment scheduling/confirmations, and customer support updates.</li>
+          <li><strong>Frequency:</strong> Message frequency varies.</li>
+          <li><strong>Costs:</strong> Message & data rates may apply.</li>
+          <li><strong>Opt-out:</strong> Text <code>STOP</code> to (XXX) XXX-XXXX to cancel. You will receive a one-time opt-out confirmation text. No further messages will be sent.</li>
+          <li><strong>Help:</strong> Text <code>HELP</code> for help or email <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>.</li>
+          <li><strong>Eligibility:</strong> Must provide your own mobile number. Carriers are not liable for delayed or undelivered messages.</li>
+          <li><strong>Consent not required:</strong> Consent is not a condition of purchase.</li>
+          <li><strong>Privacy:</strong> See our <a href="#privacy">Privacy Policy</a> to learn how we collect and use your information.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <p>We value your privacy. This policy explains what data we collect and how we use it.</p>
+        <ul>
+          <li><strong>Information we collect:</strong> Name, email, phone number, and any details you submit via forms or SMS.</li>
+          <li><strong>How we use it:</strong> To provide services, send SMS communications you requested/consented to, and improve our operations.</li>
+          <li><strong>Sharing:</strong> We do not sell personal data. We may share limited data with service providers (e.g., messaging platforms) to deliver texts. They are bound by contracts to protect your data.</li>
+          <li><strong>Opt-out controls:</strong> You can opt out of SMS at any time by texting <code>STOP</code>. You may also contact us to update or delete your information.</li>
+          <li><strong>Security:</strong> We use reasonable technical and organizational measures to protect your information.</li>
+          <li><strong>Contact:</strong> For privacy inquiries, email <a href="mailto:privacy@yourdomain.com">privacy@yourdomain.com</a>.</li>
+          <li><strong>Updates:</strong> We may update this Policy. Changes will be posted here with a new “Last updated” date.</li>
+        </ul>
+        <p class="small"><em>Last updated:</em> 2025-08-16</p>
+      </div>
+    </section>
+
+    <section id="tos">
+      <div class="card">
+        <h2>Terms of Service</h2>
+        <p>By using our website or communicating with us, you agree to these Terms.</p>
+        <ul>
+          <li><strong>Use of site:</strong> You may browse and contact us for information or services.</li>
+          <li><strong>No warranties:</strong> Information is provided “as is.”</li>
+          <li><strong>Limitation of liability:</strong> We are not liable for indirect or incidental damages.</li>
+          <li><strong>Governing law:</strong> These Terms are governed by the laws of STATE (USA).</li>
+          <li><strong>Contact:</strong> See <a href="#contact">Contact</a> below.</li>
+        </ul>
+        <p class="small"><em>Last updated:</em> 2025-08-16</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact</h2>
+        <p>BRAND_NAME — LEGAL_ENTITY_NAME</p>
+        <p>Address: 123 Main St, Suite 100, City, ST 00000</p>
+        <p>Email: <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a> • Phone: (555) 555-5555</p>
+        <p class="small">If you have questions about our SMS program, reply <code>HELP</code> to any message or email us.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© <span id="year"></span> BRAND_NAME. All rights reserved.</div>
+      <div class="small">This is the official website for BRAND_NAME. For SMS Terms, see the <a href="#sms-terms">SMS Terms & Conditions</a> section.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
